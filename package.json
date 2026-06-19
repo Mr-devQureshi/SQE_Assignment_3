@@ -1,0 +1,13 @@
+{
+  "name": "saucedemo-playwright-assignment",
+  "version": "1.0.0",
+  "description": "SQE Assignment - UI Automation with Playwright",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
